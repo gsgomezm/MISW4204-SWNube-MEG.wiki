@@ -7,4 +7,5 @@ https://docs.google.com/document/d/1dqfpGT76S-5LfmvbGRsY5qPKRku0muJXQ36gp_aGh3M/
 
 **Modelo Despliegue**
 
-![image](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/53950824/44136d91-c1cc-4c09-959f-275d02007ee5)
+
+![DESPLIEGUE (3)](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/143345143/ca9e5b10-0791-41d8-a9e7-67c2a008c2de)
