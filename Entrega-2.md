@@ -32,8 +32,14 @@ En el diagrama de despliegue se puede observar que para los componentes del `API
 ## Tutorial de uso
 https://youtu.be/2Qf99TwJxe4
 
+## Videos de prueba
+
+* https://videos.pexels.com/video-files/3209828/3209828-uhd_3840_2160_25fps.mp4
+* https://sample-videos.com/video321/mp4/720/big_buck_bunny_720p_20mb.mp4
+* https://sample-videos.com/video321/mp4/480/big_buck_bunny_480p_30mb.mp4
+
 ## Recomendaciones importantes
-El campo filename del método que crea una tarea (realiza la carga y procesamiento del video) debe estar en el siguiente formato y ser un video .mp4:
+El campo filename en el body del request del método que crea una tarea `POST task` (realiza la carga y procesamiento del video) debe estar en el siguiente formato y ser un video .mp4:
 
 "filename":"https://file-examples.com/wp-content/storage/2017/04/file_example_MP4_480_1_5MG.mp4"
  
