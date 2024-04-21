@@ -30,7 +30,8 @@ En el diagrama de despliegue se puede observar que para los componentes del `API
 # Uso de la plataforma
 
 ## Tutorial de uso
-https://youtu.be/2Qf99TwJxe4
+semana 1:https://youtu.be/2Qf99TwJxe4 
+semana 2:https://youtu.be/tLMzPjJxjsI
 
 ## Videos de prueba
 
