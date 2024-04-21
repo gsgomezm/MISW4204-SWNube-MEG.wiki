@@ -1,0 +1,26 @@
+# Documentación
+
+## Arquitectura
+
+La arquitectura es un estilo de capas la capa Web tiene el API y la Vista de la aplicación, en la capa lógica se encuentran los componentes que efectuan el procesamiento del video, es decir el worker y la cola, además de un servidor que permite compartir los archivos entre la cola y el worker. Finalmente, en la capa de datos se encuentra la base de datos de la plataforma a la cual acceden el API y el Worker respectivamente.
+
+
+## Diagrama de componentes
+
+A continuación, se muestra el diagrama de componenetes de la aplicación:
+
+![diagrama_componentes vpd](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/0b2daa91-082e-4279-9d61-8e2d150a6b12)
+
+## Diagrama de dominio
+
+A continuación, se muestra el diagrama de dominio de la aplicación, el cual cuenta con dos entidades, la primera `User` y la segunda `Video`, con una relación de uno a muchos y que a su vez reprensentan las Task o tareas que se crean en la aplicación relacionadas al procesamiento de los videos:
+
+![diagrama_dominio vpd](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/99217064-00bd-496a-8923-9944727ef198)
+
+# Diagrama de despliegue
+
+En el diagrama de despliegue se puede observar que para los componentes del `API`, `Worker`, `Cola` y `NFS` se cuenta con un nodo o servidor GCP E2 micro. La base de datos se encuentra en su propia instancia GCP optimizada para almacenamiento y bases de datos relacionales.
+
+
+![fpv-deployment](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/9ac7f9f5-9d90-4106-b7e2-54e08f1d394e)
+
