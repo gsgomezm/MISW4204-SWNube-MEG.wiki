@@ -21,8 +21,7 @@ A continuación, se muestra el diagrama de dominio de la aplicación, el cual cu
 
 En el diagrama de despliegue se puede observar que para los componentes del `API`, `Worker`, `Cola` y `NFS` se cuenta con un nodo o servidor GCP E2 micro. La base de datos se encuentra en su propia instancia GCP optimizada para almacenamiento y bases de datos relacionales.
 
-
-![fpv-deployment](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/9ac7f9f5-9d90-4106-b7e2-54e08f1d394e)
+![diagrama_despliegue vpd](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/835bdb7f-cc0a-4ef3-9478-db4a42b7bff9)
 
 # Pruebas de carga
 Documento de plan de pruebas y análisis de resultados
@@ -33,8 +32,11 @@ Documento de plan de pruebas y análisis de resultados
 # Uso de la plataforma
 
 ## Tutorial de uso
-semana 1:https://youtu.be/2Qf99TwJxe4 
-semana 2:https://youtu.be/tLMzPjJxjsI
+
+Semana 1:https://youtu.be/2Qf99TwJxe4 
+
+Semana 2:https://youtu.be/tLMzPjJxjsI
+
 
 ## Videos de prueba
 
@@ -46,4 +48,3 @@ semana 2:https://youtu.be/tLMzPjJxjsI
 El campo filename en el body del request del método que crea una tarea `POST task` (realiza la carga y procesamiento del video) debe estar en el siguiente formato y ser un video .mp4:
 
 "filename":"https://file-examples.com/wp-content/storage/2017/04/file_example_MP4_480_1_5MG.mp4"
- 
