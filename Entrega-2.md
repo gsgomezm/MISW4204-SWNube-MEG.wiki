@@ -25,6 +25,9 @@ En el diagrama de despliegue se puede observar que para los componentes del `API
 ![fpv-deployment](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/9ac7f9f5-9d90-4106-b7e2-54e08f1d394e)
 
 # Pruebas de carga
+Documento de plan de pruebas y análisis de resultados
+
+[Objetivos plan de pruebas y resultados.pdf](https://github.com/gsgomezm/MISW4204-SWNube-MEG/files/15056309/Objetivos.plan.de.pruebas.y.resultados.pdf)
 
 
 # Uso de la plataforma
