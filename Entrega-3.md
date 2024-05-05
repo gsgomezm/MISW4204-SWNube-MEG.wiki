@@ -2,26 +2,25 @@
 
 ## Arquitectura de la aplicación
 
-La arquitectura es un estilo de capas, donde la capa Web tiene la API y la Vista de la aplicación, en la capa lógica se encuentran los componentes que efectuan el procesamiento del video, es decir el worker y la cola, además de un bucket que permite compartir los archivos entre la cola y el worker. Finalmente, en la capa de datos se encuentra la base de datos de la plataforma a la cual acceden la API y el Worker respectivamente.
-
+La arquitectura de la placación es un estilo de capas, donde la capa Web tiene la `API` y la `Vista` de la aplicación, en la capa lógica se encuentran los componentes que efectuan el procesamiento del video, es decir el `Worker` y la `Cola`, además de un `Bucket` que permite almacenar los videos descargados y procesados por el `Worker`. Finalmente, en la capa de datos se encuentra la base de datos de la plataforma a la cual acceden la `API` y el `Worker` respectivamente.
 
 ### Diagrama de componentes
 
 A continuación, se muestra el diagrama de componenetes de la aplicación:
 
-![diagrama_componentes vpd](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/0b2daa91-082e-4279-9d61-8e2d150a6b12)
+![diagramaComponentes](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/0b2daa91-082e-4279-9d61-8e2d150a6b12)
 
 ### Diagrama de dominio
 
-A continuación, se muestra el diagrama de dominio de la aplicación, el cual cuenta con dos entidades, la primera `User` y la segunda `Video`, con una relación de uno a muchos y que a su vez reprensentan las Task o tareas que se crean en la aplicación relacionadas al procesamiento de los videos:
+A continuación, se muestra el diagrama de dominio de la aplicación, el cual cuenta con dos entidades, la primera `User` y la segunda `Video`, con una relación de uno a muchos y que a su vez reprensentan las `Task` o tareas que se crean en la aplicación relacionadas al procesamiento de los videos:
 
-![diagrama_dominio vpd](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/99217064-00bd-496a-8923-9944727ef198)
+![diagramaDominio](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/99217064-00bd-496a-8923-9944727ef198)
 
 ### Diagrama de despliegue
 
-En el diagrama de despliegue se puede observar que para los componentes del `API`, `Worker`, `Cola` y `NFS` se cuenta con un nodo o servidor GCP E2 micro. La base de datos se encuentra en su propia instancia GCP optimizada para almacenamiento y bases de datos relacionales.
+En el diagrama de despliegue se puede observar que se cuenta con un nodo que contiene el `Balanceador de Carga HTTP` de GCP. Para los componentes del `API`, `Worker` y `Cola` se cuenta con un nodo o servidor GCP E2 micro. La base de datos se encuentra en su propia instancia GCP optimizada para almacenamiento y bases de datos relacionales. Finalmente, se tiene un `Bucket` en Cloud Storage llamado `FPVVideos` para el almacenamiento de los videos descargados y procesados, el cual es utilizado por el `Woker` de la aplicación.
 
-![diagrama_despliegue vpd](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/835bdb7f-cc0a-4ef3-9478-db4a42b7bff9)
+![diagramaDespliegue](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/14937f62-11cb-4b08-a2e8-d1d0aad7fd6e)
 
 ## Arquitectura GCP (Google Cloud Platform)
 
@@ -81,9 +80,9 @@ Contiene un bucket estándar para el almacenamiento de los archivos que se desca
 
 * Tipo de ubicación: regional.
 * Clase almacenamiento: estándar, será utilizado para los datos a los que se accede con frecuencia (datos “activos”) como los videos.
-* Cantidad total de almacenamiento: 500 GB.
-* Cantidad de recuperación de datos: 200 GB.
-* Datos transferidos entre los servicios de GCP: 250 GB.
+* Cantidad total de almacenamiento: 250 GB.
+* Cantidad de recuperación de datos: 100 GB.
+* Datos transferidos entre los servicios de GCP: 100 GB.
 * Región de origen: Latinoamerica.
 * Región de destino: Latinoamérica.
 
@@ -95,7 +94,7 @@ Es un servicio de bases de datos relacional totalmente administrado en GCP. Se u
 * Tipo: Postgress.
 * Edición Cloud SQL: empresarial.
 * Número de instancias: 1 instancia.
-* vCPUs: 8.
+* vCPUs: 4.
 * Memoria: 40 GB.
 * Almacenamiento: 100 GB.
 
