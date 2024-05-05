@@ -8,7 +8,7 @@ La arquitectura de la placación es un estilo de capas, donde la capa Web tiene 
 
 A continuación, se muestra el diagrama de componenetes de la aplicación:
 
-![diagramaComponentes](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/0b2daa91-082e-4279-9d61-8e2d150a6b12)
+![diagramaComponentes](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/919d9a70-eea5-4bb3-b17a-1f410785648c)
 
 ### Diagrama de dominio
 
