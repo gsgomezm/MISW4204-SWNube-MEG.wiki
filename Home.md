@@ -1,6 +1,4 @@
-## EQUIPO 13
-
-## Integrantes
+## Equipo 18 - Integrantes
 | Nombre | Correo | 
 |----------|----------|
 | Miguel Parra | ma.parrat@uniandes.edu.co |
