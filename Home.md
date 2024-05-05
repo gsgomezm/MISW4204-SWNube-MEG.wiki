@@ -5,6 +5,12 @@
 | Geraldine Gómez Millán | gs.gomezm1@uniandes.edu.co |
 | Eduardo Benito Castro | e.benito@uniandes.edu.co |
 
+## [Entrega 1](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-1)
+
+* [Arquitectura](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-1#arquitectura)
+* [Plan de análisis de capacidad](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-1#plan-de-an%C3%A1lisis-de-capacidad)
+* [Tutorial de uso](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-1#tutorial-de-uso)
+
 ## [Entrega 2](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-2)
 
 * [Documentación](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-2#documentaci%C3%B3n)
