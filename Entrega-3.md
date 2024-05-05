@@ -98,7 +98,7 @@ Es un servicio de bases de datos relacional totalmente administrado en GCP. Se u
 * Memoria: 40 GB.
 * Almacenamiento: 100 GB.
 
-### Monitoring
+## Monitoring
 
 Se está utilizando el servicio de Monitoring transversalmente en todos los componentes de la arquitectura, con la el objetivo de identificar picos de tráfico alto, gestionar y tener un mayor control de los recursos, crear alarmas y notificaciones e identificar patrones que permitan reducir costos de la operación.
 
@@ -118,7 +118,7 @@ Las métricas utilizadas son las siguientes:
 * Uso de la CPU
 * Escritura y lectura del disco
 
-## Pruebas de Carga
+# Pruebas de Carga
 
 Documento de plan de pruebas y análisis de resultados:
 
