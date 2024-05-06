@@ -152,3 +152,7 @@ El campo filename en el body del request del método que crea una tarea `POST ta
 
 En el siguiente video se encuentra la sustentación de la entrega:
 * https://youtu.be/g1qxvu7PwqQ
+
+La presentación puede ser visualizada en el siguiente documento:
+* [Sustentación Entrega 3.pptx](https://github.com/gsgomezm/MISW4204-SWNube-MEG/files/15215401/Sustentacion.Entrega.3.pptx)
+
