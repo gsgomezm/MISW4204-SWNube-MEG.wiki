@@ -1,3 +1,11 @@
+# Sustentación de la entrega
+
+En el siguiente video se encuentra la sustentación de la entrega:
+* https://youtu.be/g1qxvu7PwqQ
+
+La presentación puede ser visualizada en el siguiente documento:
+* [Sustentación Entrega 3.pptx](https://github.com/gsgomezm/MISW4204-SWNube-MEG/files/15215401/Sustentacion.Entrega.3.pptx)
+
 # Documentación
 
 ## Arquitectura de la aplicación
@@ -129,8 +137,6 @@ En el siguiente documento se encuentra el plan de pruebas de carga y análisis d
 ## Resultados:
 
 * 
-[Objetivos plan de pruebas.pdf](https://github.com/gsgomezm/MISW4204-SWNube-MEG/files/15215685/Objetivos.plan.de.pruebas.pdf)
-
 
 # Uso de la plataforma
 
@@ -149,12 +155,3 @@ https://youtu.be/tLMzPjJxjsI
 El campo filename en el body del request del método que crea una tarea `POST task` (realiza la carga y procesamiento del video) debe estar en el siguiente formato y ser un video .mp4:
 
 "filename":"https://file-examples.com/wp-content/storage/2017/04/file_example_MP4_480_1_5MG.mp4"
-
-# Sustentación de la entrega
-
-En el siguiente video se encuentra la sustentación de la entrega:
-* https://youtu.be/g1qxvu7PwqQ
-
-La presentación puede ser visualizada en el siguiente documento:
-* [Sustentación Entrega 3.pptx](https://github.com/gsgomezm/MISW4204-SWNube-MEG/files/15215401/Sustentacion.Entrega.3.pptx)
-
