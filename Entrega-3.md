@@ -151,4 +151,4 @@ El campo filename en el body del request del método que crea una tarea `POST ta
 # Sustentación de la entrega
 
 En el siguiente video se encuentra la sustentación de la entrega:
-* video: https://youtu.be/g1qxvu7PwqQ
+* https://youtu.be/g1qxvu7PwqQ
