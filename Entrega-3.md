@@ -131,7 +131,7 @@ En el siguiente documento se encuentra el plan de pruebas de carga y análisis d
 
 ## Resultados:
 
-* [Objetivos plan de pruebas y resultados.pdf]()
+* 
 
 # Uso de la plataforma
 
