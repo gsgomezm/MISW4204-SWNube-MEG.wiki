@@ -129,6 +129,8 @@ En el siguiente documento se encuentra el plan de pruebas de carga y análisis d
 ## Resultados:
 
 * 
+[Objetivos plan de pruebas.pdf](https://github.com/gsgomezm/MISW4204-SWNube-MEG/files/15215685/Objetivos.plan.de.pruebas.pdf)
+
 
 # Uso de la plataforma
 
