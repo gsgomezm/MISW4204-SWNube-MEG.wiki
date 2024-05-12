@@ -23,9 +23,9 @@ A continuación, se muestra el diagrama de dominio de la aplicación, el cual cu
 
 ### Diagrama de despliegue
 
-En el diagrama de despliegue se puede observar que se cuenta con un nodo que contiene el `Balanceador de Carga HTTP` de GCP. Para los componentes del `API`, `Worker` y `Cola` se cuenta con un nodo o servidor GCP E2 micro. La base de datos se encuentra en su propia instancia GCP optimizada para almacenamiento y bases de datos relacionales. Finalmente, se tiene un `Bucket` en Cloud Storage llamado `FPVVideos` para el almacenamiento de los videos descargados y procesados, el cual es utilizado por el `Woker` de la aplicación.
+En el diagrama de despliegue se puede observar que se cuenta con un nodo que contiene el `Balanceador de Carga HTTP` de GCP. Para los componentes del `API` y `Worker` se cuenta con un nodo o servidor GCP E2 micro. Se esta utilizando el `Servicio de mensajeria Pub/Sub` de GCP entre el `API` y `Worker` para gestionar los videos que debe ser procesados. La base de datos se encuentra en su propia instancia GCP optimizada para almacenamiento y bases de datos relacionales. Finalmente, se tiene un `Bucket` en Cloud Storage llamado `FPVVideos` para el almacenamiento de los videos descargados y procesados, el cual es utilizado por el `Woker` de la aplicación.
 
-![diagramaDespliegue](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/14937f62-11cb-4b08-a2e8-d1d0aad7fd6e)
+![diagramaDespliegue](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/d4bc1b12-8950-4c35-a117-9e02563fa21e)
 
 ## Arquitectura GCP (Google Cloud Platform)
 
