@@ -79,7 +79,7 @@ Esta instancia corresponde a la plantilla del grupo de instancias que tiene el b
 
 ### Servicio de mensajeria Pub/Sub
 
-Es el servicio de mensajería en tiempo real que permite la entrega asíncrona y confiable de mensajes para el procesamiento de los videos entre la `API` y el `Worker`. Sigue el patrón de diseño "Publicación/Suscripción", permitiendo que la API publique mensajes en un tema (topic) el cual se llama `videos` y que el `Worker` los consuman suscribiéndose a esos temas.
+Es el servicio de mensajería en tiempo real que permite la entrega asíncrona y confiable de mensajes para el procesamiento de los videos entre la `API` y el `Worker`. Sigue el patrón de diseño "Publicación/Suscripción", permitiendo que la API publique mensajes en un tema (topic) el cual se llama `videos` y que el `Worker` los consuma.
 
 #### Características
 
