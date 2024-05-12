@@ -31,11 +31,11 @@ En el diagrama de despliegue se puede observar que se cuenta con un nodo que con
 
 A continuación, se muestra la arquitectura implementada con los servicios de GCP:
 
-![arquitecturaGCP](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/dc97d21f-4898-4216-afff-29f0dc5bcc3b)
+![arquitecturaGCP](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/4f81808e-1318-4210-9c52-cab791a9f84c)
 
 ### Descripción de los componentes:
 
-Se propone una arquitectura, utilizando Google Cloud Platform (GCP), compuesta por un `Balanceador de carga HTTPS`, un `Grupo de instancias de Compute Engine para la API`, una `Instancia de Compute Engine` para el `Worker` y la `Cola`, un `Bucket` en Cloud Storage para almacenar los videos y una instancia de servidor de base de datos SQL Cloud con una `Base de datos relacional Postgres` para almacenar la información de los videos y usuarios de la plataforma.  Estos componentes se encuentran ubicados en la región de Iowa, debido a sus ventajas en términos de costo y emisiones de carbono.
+Se propone una arquitectura, utilizando Google Cloud Platform (GCP), compuesta por un `Balanceador de carga HTTPS`, un `Grupo de instancias de Compute Engine para la API`, un `Grupo de instancias de Compute Engine para el Worker`, un `Servicio de mensajeria Pub/Sub`, un `Bucket` en Cloud Storage para almacenar los videos y una instancia de servidor de base de datos SQL Cloud con una `Base de datos relacional Postgres` para almacenar la información de los videos y usuarios de la plataforma.  Estos componentes se encuentran ubicados en la región de Iowa, debido a sus ventajas en términos de costo y emisiones de carbono.
 
 ### Selección de la región
 
@@ -59,7 +59,7 @@ Este balanceador de carga será utilizado por el grupo de instancias del servido
 
 ### Servidor (VM) API - Grupo de instancias
 
-Esta instancia corresponde a la plantilla del grupo de instancias que tiene el balanceador de carga para distribuir el tráfico. Cada instancia puede soportar 8 peticiones concurrentes. Cuando el número de peticiones concurrentes llegue a 7, se levantará la siguiente instancia del grupo. El número máximo de instancias en el grupo será de 2, lo que significa que la arquitectura podrá soportar un máximo de 16 clientes concurrentes.
+Esta instancia corresponde a la plantilla del grupo de instancias que tiene el balanceador de carga para distribuir el tráfico. Cada instancia puede soportar 4 peticiones concurrentes. Cuando el número de peticiones concurrentes llegue a 2, se levantará la siguiente instancia del grupo. El número máximo de instancias en el grupo será de 2, lo que significa que la arquitectura podrá soportar un máximo de 8 clientes concurrentes.
 
 #### Características
 
@@ -69,13 +69,31 @@ Esta instancia corresponde a la plantilla del grupo de instancias que tiene el b
 
 ### Servidor (VM) Worker - Grupo de instancias
 
-Esta instancia ejecuta el `Worker` para el procesamiento de los videos. Contiene la plantilla del grupo de instancias que tendrá el balanceador de carga para distribuir el tráfico.
+Esta instancia corresponde a la plantilla del grupo de instancias que tiene el balanceador de carga para distribuir el tráfico del `Worker` para el procesamiento de los videos. Cada instancia puede soportar 4 peticiones concurrentes. Cuando el número de peticiones concurrentes llegue a 2, se levantará la siguiente instancia del grupo. El número máximo de instancias en el grupo será de 3, lo que significa que la arquitectura podrá soportar un máximo de 12 clientes concurrentes.
 
 #### Características
 
 * Tipo de máquina: e2-micro
 * vCPUs: 2
 * RAM: 4 GB
+
+### Servicio de mensajeria Pub/Sub
+
+Es el servicio de mensajería en tiempo real que permite la entrega asíncrona y confiable de mensajes para el procesamiento de los videos entre la `API` y el `Worker`. Sigue el patrón de diseño "Publicación/Suscripción", permitiendo que la API publique mensajes en un tema (topic) el cual se llama `videos` y que el `Worker` los consuman suscribiéndose a esos temas.
+
+#### Características
+
+* Cantidad de datos públicados al día: 10GB
+* Tipo de entrega de mensajes: Basico
+* Almacenamiento de los temas:
+  * Días de retención de los temas: 4
+  * Número de suscripciones: 1
+* Retención del almacenamiento:
+  * Número de suscripciones con mensajes confirmados retenidos: 4 
+  * Día de ventana de retención promedio: 1
+* Almacenamiento de las instantaneas:
+  * Número de instantáneas utilizadas por mes: 1
+  * Día de ventana de retención promedio: 1
 
 ### Cloud storage
 
