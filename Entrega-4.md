@@ -151,7 +151,8 @@ En el siguiente documento se encuentra el plan de pruebas de carga y análisis d
 
 ## Resultados:
 
-* [Resultados de las pruebas.pdf](htt.pdf)
+[Plan y análisis de capacidad.pdf](https://github.com/gsgomezm/MISW4204-SWNube-MEG/files/15288978/Plan.y.analisis.de.capacidad.pdf)
+
 
 # Uso de la plataforma
 
