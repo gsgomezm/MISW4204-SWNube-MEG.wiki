@@ -1,7 +1,8 @@
 # Sustentación de la entrega
 
 En el siguiente video se encuentra la sustentación de la entrega:
-* h
+ 
+* https://youtu.be/WHU53RLEV1U
 
 # Documentación
 
