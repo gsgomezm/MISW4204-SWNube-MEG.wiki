@@ -46,7 +46,7 @@ Emisiones de carbono: Iowa tiene una de las huellas de carbono más bajas de tod
 
 ### Cloud Run API - Docker/Registry
 
-Se utiliza el servicio de GCP Cloud Run para ejecutar la `API` en un contenedor `Docker`, con la finalidad de delegar la administración de la infraestructura, facilitar los despligues y su escalabilidad. La aplicación podrá soportar un máximo de 2 clientes concurrentes.
+Se utiliza el servicio de GCP Cloud Run para ejecutar la `API` en un contenedor `Docker`, con la finalidad de delegar la administración de la infraestructura, facilitar los despliegues y su escalabilidad. La aplicación podrá soportar un máximo de 2 clientes concurrentes.
 
 #### Características
 
