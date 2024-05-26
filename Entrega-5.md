@@ -118,15 +118,15 @@ Es un servicio de bases de datos relacional totalmente administrado en GCP. Se u
 
 Se está utilizando el servicio de Monitoring transversalmente en todos los componentes de la arquitectura, con la el objetivo de identificar picos de tráfico alto, gestionar y tener un mayor control de los recursos, crear alarmas y notificaciones e identificar patrones que permitan reducir costos de la operación.
 
-Se construyó un dashboard personalizado para poder visualizar paralelamente tanto los servidores de Compute Engine y la base de datos.
+Se construyó un dashboard personalizado para poder visualizar paralelamente tanto los contenedores de `Cloud Run` y la base de datos.
 
 ![dashboardMonitoring](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/9322bc51-697d-4ab1-b9ce-2e18d15ebe53)
 
 Las métricas utilizadas son las siguientes:
 
 **Compute Engine - VM/Servidores**
-* Utilización de la CPU para el grupo de instancias de la `API` y el servidor donde se encuentra desplegado el `Worker` y la `Cola`.
-* Conteo de número de solicitudes al Backend
+* Utilización de la CPU de los contenedores de la `API` y el `Worker`.
+* Conteo de número de solicitudes al Backend.
 
 **Cloud SQL - Base de datos**
 * Uso de memoria
