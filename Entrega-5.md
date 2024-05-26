@@ -14,7 +14,7 @@ La arquitectura de la aplicación es un estilo de capas, donde la capa Web tiene
 
 A continuación, se muestra el diagrama de componentes de la aplicación:
 
-![diagramaComponentes](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/919d9a70-eea5-4bb3-b17a-1f410785648c)
+![diagramaComponentes](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/6d7a5ac6-70e6-49e8-9194-557ee38f10d7)
 
 ### Diagrama de dominio
 
@@ -24,39 +24,25 @@ A continuación, se muestra el diagrama de dominio de la aplicación, el cual cu
 
 ### Diagrama de despliegue
 
-En el diagrama de despliegue se puede observar que se cuenta con un nodo que contiene el `Balanceador de Carga HTTP` de GCP. Para los componentes del `API` y `Worker` se cuenta con un nodo o servidor GCP que aprovisiona el `Servicio Cloud Run`. Se esta utilizando el `Servicio de mensajeria Pub/Sub` de GCP entre el `API` y `Worker` para gestionar los videos que deben ser procesados. La base de datos se encuentra en su propia instancia GCP optimizada para almacenamiento y bases de datos relacionales. Finalmente, se tiene un `Bucket` en Cloud Storage llamado `FPVVideos` para el almacenamiento de los videos descargados y procesados, el cual es utilizado por el `Woker` de la aplicación.
+En el diagrama de despliegue se puede observar que para los componentes del `API` y `Worker` se cuenta con un nodo o servidor GCP que aprovisiona el `Servicio Cloud Run`. Se esta utilizando el `Servicio de mensajeria Pub/Sub` de GCP entre el `API` y `Worker` para gestionar los videos que deben ser procesados. La base de datos se encuentra en su propia instancia GCP optimizada para almacenamiento y bases de datos relacionales. Finalmente, se tiene un `Bucket` en Cloud Storage llamado `FPVVideos` para el almacenamiento de los videos descargados y procesados, el cual es utilizado por el `Woker` de la aplicación.
 
-![diagramaDespliegue](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/d4bc1b12-8950-4c35-a117-9e02563fa21e)
+![diagramaDespliegue](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/64e577bb-57cb-4ebe-9bbc-d82bca4cc1ff)
 
 ## Arquitectura GCP (Google Cloud Platform)
 
 A continuación, se muestra la arquitectura implementada con los servicios de GCP:
 
-![arquitecturaGCP](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/4f81808e-1318-4210-9c52-cab791a9f84c)
+![arquitecturaGCP](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/3a9c9ea7-671b-4215-b4c3-0525698142e8)
 
 ### Descripción de los componentes:
 
-Se propone una arquitectura, utilizando Google Cloud Platform (GCP), compuesta por un `Balanceador de carga HTTPS`, un `Servicio Cloud Run para la API`, un `Servicio Cloud Run para el Worker`, un `Servicio de mensajeria Pub/Sub`, un `Bucket` en Cloud Storage para almacenar los videos y una instancia de servidor de base de datos SQL Cloud con una `Base de datos relacional Postgres` para almacenar la información de los videos y usuarios de la plataforma.  Estos componentes se encuentran ubicados en la región de Iowa, debido a sus ventajas en términos de costo y emisiones de carbono.
+Se propone una arquitectura, utilizando Google Cloud Platform (GCP), compuesta por un `Servicio Cloud Run para la API`, un `Servicio Cloud Run para el Worker`, un `Servicio de mensajeria Pub/Sub`, un `Bucket` en Cloud Storage para almacenar los videos y una instancia de servidor de base de datos SQL Cloud con una `Base de datos relacional Postgres` para almacenar la información de los videos y usuarios de la plataforma.  Estos componentes se encuentran ubicados en la región de Iowa, debido a sus ventajas en términos de costo y emisiones de carbono.
 
 ### Selección de la región
 
 La región de Iowa (us-central1) fue seleccionada por las siguientes razones:
 Costo: Iowa es una de las regiones de GCP más económicas, lo que la convierte en una opción atractiva para reducir los costos operativos.
 Emisiones de carbono: Iowa tiene una de las huellas de carbono más bajas de todas las regiones de GCP, lo que la convierte en una opción más sostenible.
-
-### Balanceador de carga
-
-Este balanceador de carga será utilizado por el grupo de instancias del servidor o máquina virtual de la API.
-
-#### Características
-
-* Tipo: HTTP
-* Alcance: regional, ya que todos los componentes de la arquitectura serán desplegados en una misma región.
-* Número de reglas de reenvío: 10 reglas
-* Cantidad de datos entrantes: 10 GB por mes.
-* Cantidad de datos salientes: 5 GB por mes.
-* Número de instancias proxies: 1. Aproximadamente, cada proxy puede procesar 18 GB por segundo y 1.400 solicitudes HTTP.
-* Número de datos procesados: 10 GB al mes.
 
 ### Cloud Run API - Docker/Registry
 
