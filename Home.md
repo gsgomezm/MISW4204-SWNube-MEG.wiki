@@ -39,13 +39,11 @@
 * [Uso de la plataforma](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-4#uso-de-la-plataforma)
 
 ## [Entrega 5](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-5)
-[Documentación](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-5#documentaci%C3%B3n)
-[Arquitectura de la aplicación](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-5#arquitectura-de-la-aplicaci%C3%B3n)
-
-[Arquitectura GCP (Google Cloud Platform)](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-5#arquitectura-gcp-google-cloud-platform)
-[Monitoring](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-5#monitoring)
-[Pruebas de Carga](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-5#pruebas-de-carga)
-
-[Uso de la plataforma](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-5#uso-de-la-plataforma)
-
-[Recomendaciones importantes](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-5#recomendaciones-importantes)
+* [Sustentación de la entrega](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-5#sustentaci%C3%B3n-de-la-entrega)
+* [Documentación](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-5#documentaci%C3%B3n)
+* [Arquitectura de la aplicación](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-5#arquitectura-de-la-aplicaci%C3%B3n)
+* [Arquitectura GCP (Google Cloud Platform)](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-5#arquitectura-gcp-google-cloud-platform)
+* [Monitoring](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-5#monitoring)
+* [Pruebas de Carga](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-5#pruebas-de-carga)
+* [Uso de la plataforma](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-5#uso-de-la-plataforma)
+* [Recomendaciones importantes](https://github.com/gsgomezm/MISW4204-SWNube-MEG/wiki/Entrega-5#recomendaciones-importantes)
