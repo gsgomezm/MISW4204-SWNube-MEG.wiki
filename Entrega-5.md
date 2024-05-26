@@ -120,13 +120,15 @@ Se está utilizando el servicio de Monitoring transversalmente en todos los comp
 
 Se construyó un dashboard personalizado para poder visualizar paralelamente tanto los contenedores de `Cloud Run` y la base de datos.
 
-![dashboardMonitoring](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/9322bc51-697d-4ab1-b9ce-2e18d15ebe53)
+![dashboardMonitoring](https://github.com/gsgomezm/MISW4204-SWNube-MEG/assets/142353132/ad0b0e7c-2e0f-4208-b271-72605b0d410c)
 
 Las métricas utilizadas son las siguientes:
 
-**Compute Engine - VM/Servidores**
+**Cloud Run - API y Worker**
 * Utilización de la CPU de los contenedores de la `API` y el `Worker`.
-* Conteo de número de solicitudes al Backend.
+* Utilización de memoria de los contenedores de la `API` y el `Worker`.
+* Conteo de número de solicitudes.
+* Panel de registros.
 
 **Cloud SQL - Base de datos**
 * Uso de memoria
