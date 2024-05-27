@@ -2,7 +2,7 @@
 
 En el siguiente video se encuentra la sustentación de la entrega y las URL de los componentes en `Cloud Run`:
  
-* Video:
+* Video: https://www.youtube.com/watch?v=SCw7sOUfjnk
 * Endpoint Cloud Run API: https://api-g4wa5o2ubq-uc.a.run.app
 * Endpoint Cloud Run Worker: https://worker-g4wa5o2ubq-uc.a.run.app
 
