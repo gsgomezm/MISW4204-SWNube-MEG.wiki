@@ -144,7 +144,7 @@ Las métricas utilizadas son las siguientes:
 
 En el siguiente documento se encuentra el plan de pruebas de carga, el análisis de capacidad efectuado y los resultados obtenidos para la aplicación y la arquitectura implementada en GCP:
 
-* [Plan análisis de capacidad y resultados.pdf](https://github.com/gsgomezm/MISW4204-SWNube-MEG/files/15289129/Plan.y.analisis.de.capacidad.pdf)
+* [Plan análisis de capacidad y resultados.pdf](https://github.com/gsgomezm/MISW4204-SWNube-MEG/files/15450757/Plan.y.analisis.de.capacidad.pdf)
 
 # Uso de la plataforma
 
